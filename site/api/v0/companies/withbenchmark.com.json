@@ -1,13 +1,27 @@
 {
   "domain": "withbenchmark.com",
   "name": "Benchmark",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 55.2,
+  "score": 58.7,
   "contributions": [
     {
       "type": "launch",
       "contribution": 1.5,
+      "occurred_at": "2026-11-14",
+      "summary": "Multi-Institution Team Introduces Embodied First Exam Benchmark for Multimodal Robotics Agents - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHoydGhvTG1INlpfSVkzWEJpU2xlamhZYnRsekhBLVJoU1hwUlNodURNV0VFQzN3Wm0wcWY1dTFwNUFXb3ZqYm5GaVl5Tml2cVhXMXlsV0lENHdZWjJYaWFscXdnWmVvUXpISVhpeVBNWTcyWkxZU1dIcWtWWUxRU1hmTHJPSld1VGJkd1Q4cmRNaXM?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-13",
+      "summary": "GreyNoise Unveils Benchmark for AI Cyber Defense Performance - ExecutiveBiz",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZUa0NSQVdzUzkxUFB0TTRDLUc1dzRmbzlkZFNKX3VXVGUza1BMVUtHNlgxeDBzZHFiSWZiQ2d0c1U4eVlsSk1tTjJvX1hTV3ZIa0hnZWttM1Iyc2NzRE9nWDdnelpacWwxYXVaVzg2YktUVlM0V1RpTXE3N2RZVUtvekdkdw?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.4,
       "occurred_at": "2026-11-12",
       "summary": "Rapidflare Launches Rapidbench, a Benchmark for AI Agents Answering Electronics Product Queries - StreetInsider",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc0M5VDdvb05rLXRiYk1DMFhRaW90WG93QS1FcUJlb1dxNzZVUG1wbGhqeWg0SmFtU0R6aFdKdnd0ZTlIQllwdEp0ZE15Tkt2VUdySUNSN2RCTEMtWkhHLTFsNlMzRkNuZ0tVN1d3eDdJYmNDZ0cxUVpoYlB2YkVXNGs1aGtuQlVzaXpqN3V1SG9oV1dacnFpdGhPcUNPeGphU2VGTTEyRzJPcWFlcjR0ck9MeFlDOG4xRTNKMVN3Q2JKZU5lOFpWT0lTemhjbVZsdEFReEgwNndoNzNUeVFoSkQ3WG1hWG5zUkhvYg?oc=5"
@@ -18,6 +32,13 @@
       "occurred_at": "2026-11-11",
       "summary": "Google Unveils Gemini 4 Carbon: A New Benchmark in AI Performance - Small Business Trends",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWZEWFN0Rk85TXhpU2VYS2wyeHhzQnF2UjRZZ2Q4d2VjRkZjV1VlN0lHa1RDN1p5ZE5iS2VMS3ZBUW1JVDY2LTJmYUpKS1FOenJNSnYzSVRYTWYzVUg5VXdkVU5Pb0pKUWVEa2FYU1FQQXpla2hhY0NyY09hY3Q4Yk5ER19qclJCTVBFeGpwc09FbGN1Zmhn?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-11",
+      "summary": "HubSync Releases First Client Experience Benchmark Report, Revealing Operational Challenges Facing CPA Firms - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQQmJiUGF2NjlURmZXMTFUU0dDdkt3emxDTTJoVWRqT2lzdzlQTG54WU1IQ3NxSUZYcXBXM1JKMHljRWdUZ3EwR0pYVmRVSEdZM0R5bENBRU11TjBlYmExWVdIYlR0RENYblUtYm5nUDB1bDhSVnJTeGZDZ2VFRlk2Uk91SEotS2pLWDc1Unl0TUpwck85YjdMcGdnQmxfcS1SOExpZFVhYWc3VktWZG5JMWpKSXc5MU1FeHhwR2ZJSm9HZEZad0x5TEVMRGFRSy1DOUhHMTA2OTRfZE9TbjQtdmJwcXBYQ0ZUYl9Db3VxMUNicnZ6dkhB?oc=5"
     },
     {
       "type": "launch",
@@ -147,21 +168,21 @@
     },
     {
       "type": "launch",
-      "contribution": 1.3,
+      "contribution": 1.2,
       "occurred_at": "2026-11-04",
       "summary": "Benchmark Senior Living Introduces Innovative New Approach to Dementia Care - StreetInsider",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWFZIT1NiZW11eWwzd3lnVjhqSFFnbjRCb3JHX0F0YVdFUXVFb3BmQUJMSGZjRzNjb3RnVVU3Q2dUWldzX05kVjVhZVRiZDVSUnRYWXg1bElJa1ZlSGtzTzhqWThVdGsycEtodnJ4b0FibnNsMTZQSVhLSHZyUXdmbFBMOEwzWHNFSlFZMkpZUGRpejFNWlE5ckRFTGZaNlhQWG5NQkJJd2t5VGdybDl0MEN6TDMzQWo2SVFnbUJ5SDNBTWRZVlFNcWVMWlJaWWs?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.3,
+      "contribution": 1.2,
       "occurred_at": "2026-11-03",
       "summary": "Benchmark launches uranium price assessments - Benchmark Mineral Intelligence",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX0xmcUdkRExvM2hBTVotZFhkWW9rYlNQVjBCR3lUT2hDSF9qQTVKd2tXbFdkMm5XdkFORTZRdDVFLWhKWmI2SkVYbFFOXzZUVG5JR3Z2UXZwbnYtWWlFX1AxeTdlVHZTWjFBeElXMk9UQ0hxaGRwNlZaQ2l2bmtxOVBaUThLaTFiZTRqaXI0NVBJem8?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.3,
+      "contribution": 1.2,
       "occurred_at": "2026-11-03",
       "summary": "FTSE Russell Launches FTSE Term ZARONIA To Support South Africa's Benchmark Transition - TradingView",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOWF5dkJRYkRfVzlXdHEtQnF3c1VnMThNa1hBWFpXSV80cFdsQnJKVHhacU9peEVRWUo2VGdjRDZnSnBfdmphWW56YXNaVmVOMExhcGwtc2o0VVFONVF0a1BtVUJDTHBpdVdabzk5RlJhVThtMHViWDk0cHJPa0x4MnUwcjVvaWFkYkI3d2hQTUFlZnhoVmVUOXdHQVU5aDhuQktYQWZ1eVZUcG9lYlVUVnduRG9DOHRwZWsyTU9YMEl2TU9yQkRORHZKdGRtaDAzWDd0dVVUNXkxVWJRWkJYZHdKWFdNdXBmbHZXRA?oc=5"
@@ -189,28 +210,28 @@
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "Celestia Unveils Voyager for AI Payments, Citing 21 Million TPS Benchmark - Cryptonews.net",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tMC0xTTFNMjNldG9rVzNXYmZCYWM4bm1MRTdoODJzMHRlaWpudEtOX1NNZXpLVFpGZ0FfNUlUWGIydEJvUF9ZdHgtRWZPakM5ajdDUlZ4SEVLZw?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "Celestia Unveils Voyager for AI Payments, Citing 21 Million TPS Benchmark - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1pab3ZHM0d3Tmw4N1h5OWJxOUJsbG1yeVdnOThnLTM3LXltZ3o4akRjOVF3VmNtMVI0cy1fVW0wZFoxUmwwdHNaYXp0cmhuWUV4RTQxY1p0UUphTlRPb3RmN0FtbzVIUDB2RnBvc1cyR19xSWlELUdpcERFeU5hSE9Pa0lfV29zTG9kSmktUFRuVHprRjBaRHY1SVAzMWh2Vi1ocGhDZWE5OUc2b2Zjajdwc1k?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "SecurityScorecard Launches the World’s First TPRM Benchmark to Test Whether AI Can Defend the Supply Chain and Withstand an Attack - Morningstar",
       "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQUFc3SWlIRlk4ekRscU0tS255QmNIdnVNdDBHUm5jZUJabkZfZzFISXBxb3dBd2d4WFRRdGk5T01tTC04NnFJZHJ5OU5aWXVOdHBNOXZ3bE9TbFNBZEZSekZyMDI2Qmo1YWxJVGEtbGsyTl9OdElnU0pyQnZ1TG5vSmVzUTJiUURXaFotYmV4TjVhM3pKOTBIeWRjM21PWTcxXzdkclFyYkFBSzJFSVpUYW1qUmZHZHYySWJXcmtxRmJEbmt1dkhxU3d6dldpNV94eU1XaTU1TkNOSXp6c0dvdEt0QXhuQVdJRHpmcXRwcVlxVTRkaXVkdzdGc0RXQ2FobUVuekRmclUtTEM3TUZNMnBoWElTUk1HbW8w?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "SecurityScorecard Launches the World’s First TPRM Benchmark to Test Whether AI Can Defend the Supply Chain and Withstand an Attack - Business Wire",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMEZzWThmZjZqUnpYNFY0eVdlU2UtS092U253RlphenhRazc3RjJsMnRHbGVGYlZQTHlsOFFTaGRPMU8zZE1pSUdWQkpvS0FrSDZ1QnZzTG5FNzF6V1dNNGFiNXIwNm9MZU9XbzZpMFJoQXctS0dacm4wa2ZSQVFxbGU1R1dqdTROekZlOXRhTW1GVmFpQkhnU3VsOFhXQ0hsb01nMlNNSi1nWUdBbERJdDIzbWNiYXNrSnMta29RaTRFUTE2NThlR3ZiWFFXS3Z0NjRHUUc5MWdNNzJkSUZFbzd5X2MxZkZubDBNY3Z5VzNYYUhkbENDeHFuYzNmQXNDM3BBUkNzc2o2SzlNd1ZTR3hpS1c?oc=5"

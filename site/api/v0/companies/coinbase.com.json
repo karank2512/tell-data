@@ -1,14 +1,14 @@
 {
   "domain": "coinbase.com",
   "name": "Coinbase",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 18.5,
+  "score": 18.2,
   "contributions": [
     {
       "type": "hiring_velocity",
       "role_family": "customer",
-      "contribution": 2.8,
+      "contribution": 2.7,
       "occurred_at": "2026-10-30",
       "summary": "4 new customer roles in 7 days vs 0.5 baseline",
       "url": "https://boards.greenhouse.io/coinbase",
@@ -144,7 +144,7 @@
     },
     {
       "type": "launch",
-      "contribution": 0.9,
+      "contribution": 0.8,
       "occurred_at": "2026-10-09",
       "summary": "Coinbase Unveils Wrapped Bitcoin cbBTC With Solana DeFi Integrations - CoinMarketCap",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVVxMGhyM1FFUElmWUc5OGk0UGljTGUxdDUzcXctMF80d01qcTB6S1AtWnlkb3QtZFFmYUkya0FRVnBUcHFBOVkwVFBQOTJyWUJQMDRBSVhzUlB4djVoZGVIVExySWhCQ0xNYVNhRE9SM19Od3o4OXJyOTZlOHM0ejZPZlhmVVAxTXBwUHN2MWtGNld1d2ZoQWwzQ21RZC10U2RwRVh2bnp5WGFIUkVB?oc=5"
@@ -152,7 +152,7 @@
     {
       "type": "hiring_velocity",
       "role_family": "engineering",
-      "contribution": 0.5,
+      "contribution": 0.4,
       "occurred_at": "2026-10-17",
       "summary": "3 new engineering roles in 7 days vs 0.5 baseline",
       "url": "https://boards.greenhouse.io/coinbase",
@@ -175,8 +175,8 @@
       ]
     }
   ],
-  "open_postings": 271,
-  "long_open_roles": 63,
+  "open_postings": 265,
+  "long_open_roles": 64,
   "sources": {
     "ats": "greenhouse:coinbase",
     "edgar_cik": null,

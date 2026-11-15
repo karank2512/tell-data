@@ -1,9 +1,9 @@
 {
   "domain": "ashbyhq.com",
   "name": "Ashby",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 4.3,
+  "score": 4.2,
   "contributions": [
     {
       "type": "hiring_velocity",
@@ -55,7 +55,7 @@
     {
       "type": "hiring_velocity",
       "role_family": "engineering",
-      "contribution": 0.8,
+      "contribution": 0.7,
       "occurred_at": "2026-11-07",
       "summary": "3 new engineering roles in 7 days vs 0.5 baseline",
       "url": "https://jobs.ashbyhq.com/ashby",
@@ -78,8 +78,8 @@
       ]
     }
   ],
-  "open_postings": 77,
-  "long_open_roles": 43,
+  "open_postings": 76,
+  "long_open_roles": 42,
   "sources": {
     "ats": "ashby:ashby",
     "edgar_cik": null,

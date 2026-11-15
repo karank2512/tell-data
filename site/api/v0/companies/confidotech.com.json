@@ -1,7 +1,7 @@
 {
   "domain": "confidotech.com",
   "name": "Confido",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
   "score": 2.4,
   "contributions": [
@@ -34,7 +34,7 @@
     }
   ],
   "open_postings": 38,
-  "long_open_roles": 14,
+  "long_open_roles": 15,
   "sources": {
     "ats": "ashby:confido",
     "edgar_cik": null,

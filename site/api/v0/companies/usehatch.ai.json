@@ -1,9 +1,9 @@
 {
   "domain": "usehatch.ai",
   "name": "Hatch",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 17.0,
+  "score": 16.8,
   "contributions": [
     {
       "type": "leadership",
@@ -25,13 +25,6 @@
       "occurred_at": "2026-10-14",
       "summary": "Hatch Bank Appoints [person] as Chief Transformation Officer",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORG1ISXdyTEVmNHdva2Jmam1wcUxTeUhiSVYwc3Ywalo2cEVFeVlYcmRyYXdIeHlLXzQ1MXhkQ2tYNFNybjlHMjc1NW9vQkhrQ3V2dTNTanRTRlNuQnhyZ1RDZmdLeE9mQXJzZWVYeW5manlURFBDQlpuWnBXT1RjcnQxSllEeC1leTUxV28tbERpeXBOYTJLX20zRzZ1N1dqUG5yeDhiRFJaeEVwZll2eFRLUkxlcU9fajhUZEEwZEl4WkRHSHFpYUEtYXp2bUdwVTRKQk5tZjM1VkFacnlr?oc=5"
-    },
-    {
-      "type": "launch",
-      "contribution": 1.4,
-      "occurred_at": "2026-11-10",
-      "summary": "MG4 EV Urban special edition launches: $33,990 drive-away EV hatch arrives as sales climb - EV Central",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWY5X3hRM0hpNzhSTzZkY3pudTlFWkpJWVM2ZDFnTG5may15czJGNTRWX3FjaUUyTkZGNjhPd0dNUENlSU96eGZRbnU3TThyUEVrNnF1OE9KVEg1dDUwUzE0bzRMVWlDSnd6QXVPZGp4eFhZQ181cVhnZ1czekZtcGJmRmxVVWRqR3l5TVJmb1ZOQkMzMlljWEV2M1I5R0RYU1JLampyTmlxSThaU005bDlB?oc=5"
     },
     {
       "type": "leadership",
@@ -63,7 +56,14 @@
     },
     {
       "type": "launch",
-      "contribution": 1.4,
+      "contribution": 1.3,
+      "occurred_at": "2026-11-10",
+      "summary": "MG4 EV Urban special edition launches: $33,990 drive-away EV hatch arrives as sales climb - EV Central",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTWY5X3hRM0hpNzhSTzZkY3pudTlFWkpJWVM2ZDFnTG5may15czJGNTRWX3FjaUUyTkZGNjhPd0dNUENlSU96eGZRbnU3TThyUEVrNnF1OE9KVEg1dDUwUzE0bzRMVWlDSnd6QXVPZGp4eFhZQ181cVhnZ1czekZtcGJmRmxVVWRqR3l5TVJmb1ZOQkMzMlljWEV2M1I5R0RYU1JLampyTmlxSThaU005bDlB?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.3,
       "occurred_at": "2026-11-09",
       "summary": "FAU Queen Conch Mobile Lab Debuts in The Bahamas with First Hatch - Florida Atlantic University",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvZnBMakN6dTZkMUFMRXp3eTZ2b3U5cUh2ZXpSUWYwOWZXSDRsN2ZuZEhSd0QtS29DXzVMeXZqZzZ2N1htVjQ3SkpqcUEwZVlUbklkOVFZQ1NEbkpQR3VHVVhhbWlGdmZBN2FIUGtaSXViUEY2Q1BMSQ?oc=5"

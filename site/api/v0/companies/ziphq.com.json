@@ -1,14 +1,14 @@
 {
   "domain": "ziphq.com",
   "name": "Zip",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 4.5,
+  "score": 8.3,
   "contributions": [
     {
       "type": "hiring_velocity",
       "role_family": "sales",
-      "contribution": 2.4,
+      "contribution": 2.3,
       "occurred_at": "2026-11-04",
       "summary": "3 new sales roles in 7 days vs 0.5 baseline",
       "url": "https://jobs.ashbyhq.com/zip",
@@ -31,6 +31,20 @@
       ]
     },
     {
+      "type": "leadership",
+      "contribution": 2.0,
+      "occurred_at": "2026-11-14",
+      "summary": "appoints new CEO",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc0lKdDl1NExCNWNscG5Ha2Y1N2JYQU1rOWsycnQwUWMxVnlqUE5wOGhzaHpVdm43MG81a2pMeC1qN1VLNVFPaC1samFvcjlIQ0VWc3ZKcmJONV8waEJLcmhlbFI3ZUQtLWZDWW9iOEJFMEdoYlVLQks5cllBMjBENjZiRFJmY2EwWFVnSnkybHJRZ0NyNmhuZ2RuVFlJRVNDSHV4ZmdsWFVBU0tX?oc=5"
+    },
+    {
+      "type": "leadership",
+      "contribution": 1.9,
+      "occurred_at": "2026-11-13",
+      "summary": "appoints new CEO",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjRkeGZzMl9ienQxMl84dkZCbEgzZmk0b01BM0RfYXQ3Y1pOOGVWYXhZLUVLT3BWa3daQnpjRmNKU0xMSlNGVzd5OGFmU3hvLUtQd1JfTkhmMHNwblViUDdMMHV0VkczMDdIMlQxNnFEdm92anMzTjJNMkdXcE8yRFlsSG4tdE81aWxuMzJuSXFrUU1Y?oc=5"
+    },
+    {
       "type": "launch",
       "contribution": 1.3,
       "occurred_at": "2026-11-06",
@@ -46,7 +60,7 @@
     }
   ],
   "open_postings": 100,
-  "long_open_roles": 43,
+  "long_open_roles": 44,
   "sources": {
     "ats": "ashby:zip",
     "edgar_cik": null,

@@ -1,10 +1,17 @@
 {
   "domain": "salt.pe",
   "name": "SALT",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 10.4,
+  "score": 11.7,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-13",
+      "summary": "Salt Lake City unveils new Pioneer Park - Axios",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjl5b0ZrWF90VW5oS05iOFd5ODlUd0FONWRzNVNSYmhVX0FCWjlxZ3k5YWllMkJjN2QxdUlHMldrTy10OFYwQ2o1VG1rV1k1VHg4RUV4dDY4aGJ6c2hnLVJYSzlEOXpMWDRhN0RrVWN3Tm9vODJzYTFwRXRlVWE2N2Q1RFJmZ29Bc1hIYzZmMjd6OWRSMjk2YnpVOUxzSHdMWWowNzNVSXJhQ3M?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.4,
@@ -48,18 +55,18 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2luejFTRXoxMnR3TVlFd3Z1U0xVSDVWR09fbk9tRjIxdVNsUWM3QlpTZlpUTHZFdTJkdG9rQk9hUmNhUC1VYUtUS2tCTEpfVXhaUFIzX3YtVHJLM3g3YXVyZVAtWTBMYzVqUkhUbXlfLXpkSTZRZENfVEFUZjVoRA?oc=5"
     },
     {
-      "type": "launch",
-      "contribution": 1.0,
-      "occurred_at": "2026-10-16",
-      "summary": "Salt Lake City International Airport launches four new direct flights - TownLift, Park City News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGxlckJMR1NXN1ByeGhfQlJRSHZ5Yk84cWVEd0JrU2NPQll1QW1NYk1MWU52VjBOWXQ3RTZ3Tm12aWdZR2hvMXB4bF96UVZBcmdWbk43RDJ1MFZqenJlYUNGLW5lcTc4b0RhemlpSkZGdEhIdDBOQXhvVWtvLVdvbjhoY3hjeFE3Zk4ybl9LT2hIYll2M3k0YTYzUUItUkxj?oc=5"
-    },
-    {
       "type": "expansion",
-      "contribution": 1.0,
+      "contribution": 0.9,
       "occurred_at": "2026-11-10",
       "summary": "SERHANT. Expands to Utah, Launching in Park City and Salt Lake City - RISMedia",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUGp1MEVBdUQ0NUlkb3lfZkFnX2NfUUNfX1pyWG9tTHgyNzRRZ21Mc0N6TnBYYklRLUZ3N1NKWndYLW9ERldoejFIcmVXS0dIN3VQVlM5ekpLSGoybnhyVUREandySmliSERGeDNEX0RmNHdIbWk3TXgzNHZkaUJSM29WMWo2cXRaTW0xQ0lwU0Z0V0VMSUQw?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 0.9,
+      "occurred_at": "2026-10-16",
+      "summary": "Salt Lake City International Airport launches four new direct flights - TownLift, Park City News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGxlckJMR1NXN1ByeGhfQlJRSHZ5Yk84cWVEd0JrU2NPQll1QW1NYk1MWU52VjBOWXQ3RTZ3Tm12aWdZR2hvMXB4bF96UVZBcmdWbk43RDJ1MFZqenJlYUNGLW5lcTc4b0RhemlpSkZGdEhIdDBOQXhvVWtvLVdvbjhoY3hjeFE3Zk4ybl9LT2hIYll2M3k0YTYzUUItUkxj?oc=5"
     },
     {
       "type": "launch",

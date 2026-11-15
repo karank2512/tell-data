@@ -1,10 +1,17 @@
 {
   "domain": "every.io",
   "name": "Every",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 1.1,
+  "score": 2.6,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-13",
+      "summary": "Starbucks Japan releases new Bearista glass tumbler that changes character with every drink - SoraNews24",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd3pSZjFyQjZHc1JnYlVUTmdqY29VbGNfTGpDVUpwWXVKdDRWeXRSYnRrMEhhaXZXQTQwQ1VUbDIydC1uZlNjNnBfUnZhNU9GbFphS2Q4Y01WYlBlWmpIdzQ3a2hjSGhiQk9wZ24wLU5BYThoSFFteHFCYm9QeGx3djVqYURwcXZqZk5pTlZLSDV5U3oyZ2E3b0RlVGZfVHJiMmE2Tk11RzZULUVUcGZ2dk8tMm1ZdlF1N3Zqa0dYRG1YNlpz0gHKAUFVX3lxTFBQekpaV3FIczBZS2thSXltRG14RkI3RFdvcnJxYmhyTXUyNHc4YXNpRkdDVUFJZlpyeFlNNTZIdXl4NnkxVGdIaVhUTUFaMXBQZHA2UzlLb2lKcGxMb1ozSHlzTl9UZmxDSG1NQWlwa05ET1RaQUMxWmpQSXlmRzJSVGhpeWtxa1NVMi1Kb0xHVVd3b3RVWmkyMWxYUVlUaUxQdURhRzdGY184X25vbnU2QnlVNW04c3JyVWszMVkzVnV2Qzh3MVpRWHc?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.1,

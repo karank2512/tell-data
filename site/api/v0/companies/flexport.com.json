@@ -1,14 +1,14 @@
 {
   "domain": "flexport.com",
   "name": "Flexport",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 7.8,
+  "score": 7.6,
   "contributions": [
     {
       "type": "hiring_velocity",
       "role_family": "sales",
-      "contribution": 3.0,
+      "contribution": 2.9,
       "occurred_at": "2026-11-14",
       "summary": "3 new sales roles in 7 days vs 1.0 baseline",
       "url": "https://boards.greenhouse.io/flexport",
@@ -33,7 +33,7 @@
     {
       "type": "hiring_velocity",
       "role_family": "gtm_ops",
-      "contribution": 2.8,
+      "contribution": 2.7,
       "occurred_at": "2026-11-11",
       "summary": "3 new gtm ops roles in 7 days vs 1.25 baseline",
       "url": "https://boards.greenhouse.io/flexport",

@@ -1,14 +1,14 @@
 {
   "domain": "amplitude.com",
   "name": "Amplitude",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 18.4,
+  "score": 18.1,
   "contributions": [
     {
       "type": "hiring_velocity",
       "role_family": "sales",
-      "contribution": 2.7,
+      "contribution": 2.6,
       "occurred_at": "2026-10-28",
       "summary": "4 new sales roles in 7 days vs 0.5 baseline",
       "url": "https://jobs.ashbyhq.com/amplitude",
@@ -37,7 +37,7 @@
     },
     {
       "type": "leadership",
-      "contribution": 1.9,
+      "contribution": 1.8,
       "occurred_at": "2026-11-08",
       "summary": "Amplitude Appoints [person] Founder Vijaye Raji to Board of Directors",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSldGWHBUbHcwTXBldDRRNjNKRjdRSUVYODZVaVJKQjhUVmYyRUdtRWQ5YWFrSC1UUDZVVFJmaUFwZE10UklhMlRCVUZMaVY2NmlIV1diZGJrbnlwU2Nfd3ctZldUS3hNQ1RhRF90TjNaX3RSbjhPZDh2TWhrdUlsNUdrdDJaVDZMdC15YTJXdElvT0lxWFcyS01IZkk2OTE1RE1BWQ?oc=5"
@@ -120,7 +120,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.0,
+      "contribution": 0.9,
       "occurred_at": "2026-10-15",
       "summary": "Humankind 2: Amplitude Studios unveils its new strategy game, due in 2027 on PC - Sortir à Paris",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaU1mY0xMTEowa19KemQyaFlaSGlqN2VGQW84dmJua2JZdjQxdGlvbWgtSURSd09SRkN3NloxeEpoTFhDc0ZzbjFSTW1hNTNxQmpBSU9POUxVbVBaZ3hMbFB5SDMzX3ZUTVhGaW1PdDk0bjdQbWU1ZzhZck1McW1iN2dNck5SV2o5V0VzdWRfemFtLUVoRFNNOW0tcGhKTHVid0thZmliREZFYTJCZ2JzRVJiQ0lkRGpXcXREeGxpNTd6Vk9sSmd1UkhMLWFDWXliTElzbWR6Wmdiakhtem1vVkZRR1RvQQ?oc=5"
@@ -133,8 +133,8 @@
       "url": "https://amplitude.com/blog/zoning-insights-website-conversion-optimization"
     }
   ],
-  "open_postings": 53,
-  "long_open_roles": 7,
+  "open_postings": 48,
+  "long_open_roles": 6,
   "sources": {
     "ats": "ashby:amplitude",
     "edgar_cik": null,

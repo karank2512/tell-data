@@ -1,14 +1,14 @@
 {
   "domain": "brex.com",
   "name": "Brex",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 14.8,
+  "score": 14.5,
   "contributions": [
     {
       "type": "hiring_velocity",
       "role_family": "sales",
-      "contribution": 4.7,
+      "contribution": 4.6,
       "occurred_at": "2026-11-12",
       "summary": "5 new sales roles in 7 days vs 0.75 baseline",
       "url": "https://boards.greenhouse.io/brex",
@@ -73,7 +73,7 @@
     {
       "type": "hiring_velocity",
       "role_family": "sales",
-      "contribution": 2.0,
+      "contribution": 1.9,
       "occurred_at": "2026-10-27",
       "summary": "3 new sales roles in 7 days vs 0.5 baseline",
       "url": "https://boards.greenhouse.io/brex",
@@ -208,7 +208,7 @@
     {
       "type": "hiring_velocity",
       "role_family": "finance_ops",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-11-03",
       "summary": "5 new finance ops roles in 7 days vs 0.5 baseline",
       "url": "https://boards.greenhouse.io/brex",
@@ -291,8 +291,8 @@
       ]
     }
   ],
-  "open_postings": 288,
-  "long_open_roles": 113,
+  "open_postings": 286,
+  "long_open_roles": 112,
   "sources": {
     "ats": "greenhouse:brex",
     "edgar_cik": null,

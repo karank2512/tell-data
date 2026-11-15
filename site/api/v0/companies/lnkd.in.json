@@ -1,9 +1,9 @@
 {
   "domain": "lnkd.in",
   "name": "Zen",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 23.1,
+  "score": 22.8,
   "contributions": [
     {
       "type": "launch",
@@ -14,14 +14,14 @@
     },
     {
       "type": "launch",
-      "contribution": 1.5,
+      "contribution": 1.4,
       "occurred_at": "2026-11-13",
       "summary": "AMD AOCL 6.0 Introduces New RNG Library, Initial Zen 6 CPU Optimizations - Phoronix",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OekRhRVJkbFFqSEtyMjVXX01oUzhuYWQ2VXlkdWpBRHE2aVlTbHhodFp4a2dyZVRUTDRsUmJEdDc4Y0FIekNyeGYwSDNEb0RCUW9CLQ?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.5,
+      "contribution": 1.4,
       "occurred_at": "2026-11-12",
       "summary": "AMD launches Zen 6 Venice Based Epyc CPUs - Semiaccurate",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPS0E3WElveW56X0ZhczZNSmU4LTJhMXk3eFR4MGtXaWN4RFdNb19jMXZWWHpJOTdlWXZLeUE0dTZlNjI1cW15Umlha0FtdlRYRnptUWNqYlRMX0JSck83a2JuUXZLWmFTd012X0JLVG5ON21LNXNxUVpqVlBPYjFLeDFUcWEwQTktbWc?oc=5"
@@ -84,7 +84,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "Zen.com rolls out pay-by-bank in nine European markets with Mastercard - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mNW5UaDhKWlVlYnZOQzRueDR2QVZWd0hwM25hOWplVDRIRlJhbzk0dnp3NjhhT0pnS0xhR1pVazlVQ1EzVVZUeFdDclpsMENoWkJLLUZyTU5fQzVENE1MRW11MXFpQURxdk1VOUdBNDg0Zy1YNXRB?oc=5"

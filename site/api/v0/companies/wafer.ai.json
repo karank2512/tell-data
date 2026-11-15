@@ -1,9 +1,9 @@
 {
   "domain": "wafer.ai",
   "name": "Wafer",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 13.5,
+  "score": 13.2,
   "contributions": [
     {
       "type": "hiring_velocity",
@@ -48,7 +48,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.4,
+      "contribution": 1.3,
       "occurred_at": "2026-11-08",
       "summary": "Diamond Foundry unveils world’s first 200mm single-crystal diamond wafer - Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcW5pcEdGX1dhWWxWSUI3ZXEzVUJBQzFhdkdxTUdYUjA4eGxReEhmZzNXLXhYaTAzSFRTU2kzS0Q0RjhDM2JNQWxtWnE0UWpGME1XYnY5V2wyUFhWYlUtb2ludjBzeFBISmFoR1VYUzh4a3ZsZC1GNTRiR1pnblFuODJSOWg?oc=5"
@@ -76,7 +76,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.0,
+      "contribution": 0.9,
       "occurred_at": "2026-10-15",
       "summary": "Anderon Releases First Superconducting Quantum PDK for 300mm Wafer Fabrication - Quantum Computing Report",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbHhFdHd6RFZHYXE2dXB2a0c3SEFRdE5OVnl1eEEyZFhWbUNyTksyd09XOV9lSEVpVmJPRkNOZ1lnSU9ORENOcldMTGluS0lETVRQdm9VellZV1FqWWVtTEQtV0ZXWVFJRm9zZTE2NmwzS1JiUlFsem1WMVk3M1BtVXNsaFhsTjFZQXhtNlk1dVFuUmx6QkZ5ZGFiTU9aSnpKSDl4R3FDcG5LZzY2OE1xemxoYk_SAboBQVVfeXFMUGZhRW5sQ2I4dkVmdmNuTjk3cVFmNllvcjZncEk2aGpEXy02Q1FEbnQ1N0pYQTJaR01WQ3hqSlpMazlNcC1Xdk5vSHR4VU43a0EyYmZKdkgtaGdPWmhWY1JWTm5XbUpQYlJRaXA5ZUtSZDd6WnZJcDA4V18zT2FMUUxWbXN1WEY3bTk0NUlBNk5Wd2l5ZkEwdEFBdEtqX1Nad1hBSlpYOWIxMjFBQnpFUVJyYm8yQ0ZfZ3lB?oc=5"
@@ -91,7 +91,7 @@
     {
       "type": "hiring_velocity",
       "role_family": "engineering",
-      "contribution": 0.9,
+      "contribution": 0.8,
       "occurred_at": "2026-11-11",
       "summary": "3 new engineering roles in 7 days vs 0.5 baseline",
       "url": "https://jobs.ashbyhq.com/wafer",

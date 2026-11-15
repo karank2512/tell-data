@@ -1,9 +1,9 @@
 {
   "domain": "gitlab.com",
   "name": "GitLab",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 10.4,
+  "score": 10.3,
   "contributions": [
     {
       "type": "launch",
@@ -28,7 +28,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.1,
+      "contribution": 1.0,
       "occurred_at": "2026-10-22",
       "summary": "Max-severity GitLab bug allows remote code execution over 12 years of releases - The Register",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQVJOWmRQbnc3ZHBWdGR5d2xIZmVVRXI3N0Z4eUxVaE1LbGt5TkhTV2hLdE15dldBQnBNOGFoQ2s1LWFxNk9HLS11RXBlakJkWkMzX2dwVGpTaDkxajBnRmV0ZXdIM003VUlRZUtqNkhZR2JiNlJBNWM3UjF0aDJibmhFT2cyNmZkWVRjdVdiVnZNY3pCbUw5WXdWNU9PbENCakhNVVBVUGdRWThEN3hWLTBRTnl0aE8xTEdqTmc5eC1lUlF1RXQxb1hzc3RBQnM?oc=5"

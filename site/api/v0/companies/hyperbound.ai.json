@@ -1,10 +1,17 @@
 {
   "domain": "hyperbound.ai",
   "name": "Hyperbound",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 1.4,
+  "score": 2.8,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-12",
+      "summary": "Introducing the Hyperbound Plugin for ChatGPT: Turn Real Sales Calls into Targeted Practice",
+      "url": "https://www.hyperbound.ai/blog/introducing-the-hyperbound-plugin-for-chatgpt-turn-real-sales-calls-into-targeted-practice"
+    },
     {
       "type": "launch",
       "contribution": 0.5,
@@ -27,8 +34,8 @@
       "url": "https://www.hyperbound.ai/blog/hyperbound-unveils-a-new-approach-to-autonomous-behavior-change"
     }
   ],
-  "open_postings": 5,
-  "long_open_roles": 1,
+  "open_postings": 4,
+  "long_open_roles": 0,
   "sources": {
     "ats": "ashby:Hyperbound",
     "edgar_cik": null,

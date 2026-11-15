@@ -1,17 +1,10 @@
 {
   "domain": "alkali.engineering",
   "name": "Alkali",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 7.2,
+  "score": 7.1,
   "contributions": [
-    {
-      "type": "launch",
-      "contribution": 1.4,
-      "occurred_at": "2026-11-09",
-      "summary": "Fulcrum Lithium Launches Securities Purchase Plan at $0.051 Per Share to Fund Dry Canyon Drilling and Alkali Flats Resource Upgrade - Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdVRPRlMyX3lFMWVuTUQyZ0t6WTZMQWlNTzN1THA4dU4yekgya0JCalN0NXBGUHhpVkVwdm5mZ1JGSld1LU9vcTZ5MGRHekVCMXdka1BhSkxzR3locHhzRVVDRDdkd3hrUEtrNVlNLXlLMGJCNTFETkQzWDZPLWFmNHZXUVF1VVlYeUs5MHljS1dXSjlCSnlBWTBRbTdZWjdBMFp5cnQ1Z216dEEwWlJ2a2ZZcUllYUNyZHp1bUVqXzBzWmdFNG4tWXJ6NjZqVWRMZ1BCYkJMaDlFc1lkY0piQmlKQWYwWW5FRjU5RjFnVUg3aUxGcFVDVVdRWmNMSlda?oc=5"
-    },
     {
       "type": "leadership",
       "contribution": 1.4,
@@ -25,6 +18,13 @@
       "occurred_at": "2026-10-13",
       "summary": "appoints [person]",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMk1fX09wX2lNUEdacUlIcUNFc0M5X0tVQS0xdDlOdHNZNG1UaXZoMmh2U0pPMFNvN0pxaWlIaTNuNWltRGhLM2ZuLUViYl83MUZEc0d6RWtjSG9rVGR5aDJGa2VEVXFmSlpYLU1VeUo1cWZRQVIwRjlvYmV1WTZyV29ldDhyTThGSUdjTQ?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.3,
+      "occurred_at": "2026-11-09",
+      "summary": "Fulcrum Lithium Launches Securities Purchase Plan at $0.051 Per Share to Fund Dry Canyon Drilling and Alkali Flats Resource Upgrade - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOdVRPRlMyX3lFMWVuTUQyZ0t6WTZMQWlNTzN1THA4dU4yekgya0JCalN0NXBGUHhpVkVwdm5mZ1JGSld1LU9vcTZ5MGRHekVCMXdka1BhSkxzR3locHhzRVVDRDdkd3hrUEtrNVlNLXlLMGJCNTFETkQzWDZPLWFmNHZXUVF1VVlYeUs5MHljS1dXSjlCSnlBWTBRbTdZWjdBMFp5cnQ1Z216dEEwWlJ2a2ZZcUllYUNyZHp1bUVqXzBzWmdFNG4tWXJ6NjZqVWRMZ1BCYkJMaDlFc1lkY0piQmlKQWYwWW5FRjU5RjFnVUg3aUxGcFVDVVdRWmNMSlda?oc=5"
     },
     {
       "type": "launch",

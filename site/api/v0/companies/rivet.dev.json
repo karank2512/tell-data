@@ -1,9 +1,9 @@
 {
   "domain": "rivet.dev",
   "name": "Rivet",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 13.0,
+  "score": 12.8,
   "contributions": [
     {
       "type": "launch",
@@ -56,7 +56,7 @@
     },
     {
       "type": "launch",
-      "contribution": 0.8,
+      "contribution": 0.7,
       "occurred_at": "2026-10-01",
       "summary": "Introducing Pi 1.0 for Rivet",
       "url": "https://rivet.dev/changelog/2026-10-01-introducing-pi-1-0-for-rivet/"
@@ -126,7 +126,7 @@
     },
     {
       "type": "launch",
-      "contribution": 0.2,
+      "contribution": 0.1,
       "occurred_at": "2026-06-17",
       "summary": "Introducing Rivet Compute",
       "url": "https://rivet.dev/changelog/2026-06-17-introducing-rivet-compute/"

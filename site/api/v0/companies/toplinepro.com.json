@@ -1,14 +1,14 @@
 {
   "domain": "toplinepro.com",
   "name": "Topline Pro",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 2.9,
+  "score": 2.8,
   "contributions": [
     {
       "type": "hiring_velocity",
       "role_family": "customer",
-      "contribution": 2.9,
+      "contribution": 2.8,
       "occurred_at": "2026-11-13",
       "summary": "3 new customer roles in 7 days vs 0.5 baseline",
       "url": "https://jobs.ashbyhq.com/topline-pro",
@@ -31,8 +31,8 @@
       ]
     }
   ],
-  "open_postings": 14,
-  "long_open_roles": 4,
+  "open_postings": 11,
+  "long_open_roles": 3,
   "sources": {
     "ats": "ashby:topline-pro",
     "edgar_cik": null,

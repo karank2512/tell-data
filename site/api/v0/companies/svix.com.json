@@ -1,10 +1,17 @@
 {
   "domain": "svix.com",
   "name": "Svix",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 0.4,
+  "score": 1.8,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-10",
+      "summary": "Introducing Svix Custom Domains",
+      "url": "https://www.svix.com/blog/custom-domains/"
+    },
     {
       "type": "launch",
       "contribution": 0.2,

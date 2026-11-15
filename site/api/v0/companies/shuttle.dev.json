@@ -1,10 +1,38 @@
 {
   "domain": "shuttle.dev",
   "name": "Shuttle",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 15.6,
+  "score": 21.2,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-13",
+      "summary": "California Science Center Launches Inspiring New Home of Space Shuttle Endeavour - The Creative + Tech Orbit",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVYtQXFUSzJjSHRQRU5qQXlMbGZWSXlmeHFCSk10cWtzd2RzczE1S1AxZEpHR1AtOUlhSng4Z3VaRzA4S0lNRDExNlZrbDllTGp3SkF0TjJrNWpMLXN3QjNkMTZwYV94OTYtNVhyZzRtTUg0bnlhaTlMazJMX0t6eQ?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-13",
+      "summary": "Space shuttle Endeavour launches its final chapter at the CA Science Center. How to explore its home - LA Local",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeElNN1EwX0FxeE44Q2RmODVjNjhUZHZoYWdUN25vYm1TMTBEVkFvNmk2a01SSlJfQklDaUZJTDNuSkcxaGN6czJRQ1dudUpXaXg1anZuRndsd1hhWHZVdmFmRHo1N3IzTHQ2eVBZeVFGeThWRXZVd19tM3djRlRzcmhZeExHNWdwRnd6aWxjYjRxNVRnOEE2MzgyRWMycFNZdTc1XzUxaUhGRW5PVmRucXNpZkpMQ1FLTnp2bmZqR09ReC0ySGVialZRcVZBaVl3VlZV?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-13",
+      "summary": "Space shuttle Endeavour launches its final chapter at the CA Science Center. How to explore its home - LAist",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcVhFWFpRLTZHQnRRMzAycVM3NmFKLUNYNms0MXU2VlJPZkZYS1FzTlF6ZE0wd25DUEhfVW0ydmJ1TXRRaDhyWklzVzBTcWdsTlhQSG14TGFOQUh0ZTd3R2RtblEyNm0yaWliaDZDTWs5eS1iQlVoSHY5Mzd2RlJwLURMWHJuTTB1MVlIYThPUngwZ0R5U2hTSGNUajBaQmpjUFQxMGpuMjBybHhXZkQ1ZnpCaTF3N3Jydm1zSlhUQVFiUnRFU0thOUNObUlQMFdnTDYxTTJ3OG5kZnJzREE?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-13",
+      "summary": "ZGF unveils a Space Shuttle addition clad in stainless steel to the California Science Center - The Architect’s Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNEpSNjZ4VlEzakFNVVROMklRTWtvbEg1cmxjYTRVdlZnZWRjU2psSFYtTHAxRUplOTdpbGZ5ZFA2eVZoQmc3SC12ckZoWEJLT2taYTJvWU9ONDZqakVnbHprSDZWVzhVYUlfOGthRWp6aHdKNUFoNWpzbWxRbTZwLW1QT3JOcXVjQURvNFZXVEQwNzlkN0hzeg?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.4,
@@ -21,14 +49,14 @@
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-28",
       "summary": "UMD rolls out electric Shuttle-UM buses - Streetcar Suburbs Publishing",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSnQzMThNenZ3Z2I2T2FnME5ZMWRNRjc5TXIxYms2LVZxNXBiaFFYT25CdEx6MS15U01LTzZMcEZFVzY4TWlFQWRhWEtBTDl4UWpWZ3VyZ1QzajJoVkZGSDNqMk0wMEN6OGpub1A2WmJXX0QyM29wZU1jcnJyMjItU2RtTVZYQzZ3b01uZUpGTm9xQWs?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-28",
       "summary": "Free Buses for Seniors! NYU Launches Shuttle Bus Pilot - New York University",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOUQ1dDFKV0h6Qk1nZUJRa3BVRGpDeTNrTnNwb1hmQ1lPLXZwTG1la3Zjc3I1MnhLVG15cnl0a1RVX3V2ajFwazBHQ0h2N1FkVGJzS0xXeE1SZHJybUxHUlprb1lDUWVPS2h2Q3FHaFN2OGtTSGFjMllpTjZQWHE0cjU4ZlZQYkhvX09OVG5feThzLUVhbkF4MEpXT3VNbE1Xa0xNY014RHBTUlhjMzlOSmJQVE84bWYtZzB0T0dkVQ?oc=5"

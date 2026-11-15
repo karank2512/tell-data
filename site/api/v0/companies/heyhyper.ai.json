@@ -1,10 +1,24 @@
 {
   "domain": "heyhyper.ai",
   "name": "Hyper",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 23.8,
+  "score": 27.4,
   "contributions": [
+    {
+      "type": "leadership",
+      "contribution": 2.0,
+      "occurred_at": "2026-11-13",
+      "summary": "Hyper Bit Technologies Ltd. (HYPE) Appoints [person] CEO",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQldvSkYxUUw3RC1pZTE4N2g5S21SdjBiclJQSUZjLWJaUVh1bzJGLUxaYjVoWEVVY3Y5VDY1UUxRZnBtXzFvcjJZbDF0X2hvaHBYNGtnQ0Z6cDlOSTdFNmJncUVtdzZmdWlwSVZ3V1gtQTZQRkdVQmsxSDN4YmJYNjI3NTU4aTdSWHNFenRRSDV6RW80U3ljYWdpUXUxaG9kZlctcVdjb2dMZ0ZOdGJIUTRiNEYtRG5xNXpMNQ?oc=5"
+    },
+    {
+      "type": "leadership",
+      "contribution": 2.0,
+      "occurred_at": "2026-11-13",
+      "summary": "Hyper Bit Technologies (HYPE) Appoints CEO and [person] Board Director",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbHpGck9DZWdyS0loNkNzQnI0V2pvX3R4R0x4SVBxU1NKcjJ2NDE4bnVsSDhsaHJUd3RZMndwemZvbTVxeG5IcjJmdVJES25kQWtvUnYzZUFPTW1rdThWSzJCY2ExcVVxUnJsVU5haXlJQ1lZR0lPQW5nTkZIN3VWb0o0R2tTYVVmT0o0QXdPeWczbTZvZ3dhMWZIb2tuS0pwMTZqUi1WUkdhOWdqMWFlT0tqQy1YRDlYaVQtZTBKSXYwUng5?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.3,
@@ -21,7 +35,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.3,
+      "contribution": 1.2,
       "occurred_at": "2026-11-03",
       "summary": "The most powerful ‘Hyper Naked’: BMW unveils its new flagship model, the M1000 RS - SPEEDWEEK.com",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNW1FUGRXM1lPbUdVcHFkcm5LcVZWSEt1NEJidnQzejZpU1JTUm5BaUhRWUI1dGlvY0VVdkpabjhhYnVDWUExYWZLMm00VjFDRHhqT2Q1VVd3c29UZXAzTUo4cl83UC1xVC1aSkhGQURKUDVKMVZjYTRnWkhxcTQxR3hqNzM?oc=5"
@@ -49,7 +63,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "Bigwave Robotics Launches Hyper Foundry to Connect Robot Data, AI Training and Deployment - Democrat and Chronicle",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSDJpZThLcFVzSE1QZUwxczNrcTMxT3R6em95bjZpUGljcVBLejNjRUxqa216TGJnWTZlTTJCbklmVzNSS3YtX3VqbWZuQ1JvbjYybnNUMGppZ2NtaDhSMGhZNW1ZVzg4dzNsaFp0THdMbXF1amxuYUd2RG9RTWwwYTB0SEx3aGxhWV9Jc0JtN0dnNjI1M2d6bXZxb0hDNjJaZm5YcVoxRkdKWGhhemZXMHd3ZVpOYUlXZEQzRUl1MnItZUliMjlrLTc4bTdPMXNLNE9wRVVyOUVSQzI5NEVnVndfTVZIemRT?oc=5"
@@ -84,14 +98,14 @@
     },
     {
       "type": "launch",
-      "contribution": 1.1,
+      "contribution": 1.0,
       "occurred_at": "2026-10-22",
       "summary": "Dual Brains, One Chip: Harvest Praxis Unveils 3nm \"Hyper AI Brain\" to Break On-Device Robotics Bottlenecks - Digital Journal",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd28yWC1ENXNwTUlpZU9uWU9JLURrTG15MXdzYzk0UF8tNC1sQm5iS21ZeUp6TzNYOF95UFdNVUxPTGJ4c2Nvb1NsVTJaY0ZGTkd1WUdtcE5Pcjd1alVGemFyQTJzb3FKRjc4blJiajFVVTZraUFWRmp0MEFYZGdJWTBBa21Dc2RyWFMtMFRFZzNaR3NFUEV3?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.1,
+      "contribution": 1.0,
       "occurred_at": "2026-10-22",
       "summary": "Google VR Studio Behind 'Job Simulator' Unveils 'Hyper Visor' Arcade Blaster for XREAL Aura - Road to VR",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00QmVUVVR2N0gyenMtcUxIRWtISmlRY0t6SkFuMENNbnpMbGtrUFA3Y3dkSXlxb3BnRkVnaTZreHR6UDJsZDdGeElwZ3hsS1RXaDBEUHR1RkVnZ1ZtN2NxM2FhbUh3UmNFR2RDSkZpYlJUdw?oc=5"

@@ -1,13 +1,13 @@
 {
   "domain": "salt.security",
   "name": "Salt Security",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 4.8,
+  "score": 4.7,
   "contributions": [
     {
       "type": "launch",
-      "contribution": 1.5,
+      "contribution": 1.4,
       "occurred_at": "2026-11-12",
       "summary": "Salt Security launches autonomous defence for agents - SecurityBrief Asia",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUGhvdE5qTmJvU0c4YTlJRVB4S3dhRnV2QjB4NmdMQW1oTmlrNENNSGFtMlZEZnJ4VGVrQnhWcldvTXZRenY1S28zYXU2R2JUWW1DOUNiRHZaclg5WUI2Zk83UGlITkp1aER0a2JEZlZ6SXpINDQ3bWc3T1l6VUxldXpjdFd3OEpTRzEtVVdn?oc=5"

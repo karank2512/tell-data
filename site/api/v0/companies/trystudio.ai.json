@@ -1,13 +1,13 @@
 {
   "domain": "trystudio.ai",
   "name": "Studio",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 37.8,
+  "score": 41.6,
   "contributions": [
     {
       "type": "leadership",
-      "contribution": 1.8,
+      "contribution": 1.7,
       "occurred_at": "2026-11-04",
       "summary": "joins [person]",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVk1RVldQN0NJbzh0bGRoT2U4UVRBeGwyRkdhUTZrdjdLQTJVNm82X041ZHhQVTByUS1fb3lxTWhaSU5OdzNYRDRfQTBQYWlqWXpybGF0czA4d3dHSXJlRnVqMVNxQnZUc2FvLTJuaHh4eEVYb1c1UlE1UDlWZmk1MWJQblBjbENaTXBNdzk5XzZpYXRGUndZTFB3?oc=5"
@@ -18,6 +18,27 @@
       "occurred_at": "2026-10-27",
       "summary": "TNT Sports hires [person] as college basketball studio, game analyst",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMkFVcTVSZHFieHo3SHZEX0RaU1pvdGIxYUF0dGJPLXFRMkZaZ05UQ1ZIRS1wMWtYUURRTUxzWEFzLWdyLVNsQUNWZHJMREh6UFl6akNXRjB0ODk3SmVKY3BIZGhBdFkta0czLUJMalY3UVg4UXNkWmx0M19qRzEwWVM1ZVA3Snl6U0o2WGI5RjFFY0cycWtkQQ?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-13",
+      "summary": "Sweetwater Center for the Arts unveils ceramics studio renovation - TribLIVE.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZldmR0FiWHJZUm1XRmpWVnRNbHBBWWFkUXRZNXBId3RVWVpMbVl0aXc3LXpZNGVWbUtFQlhyZWt6a0ppVlJIZ0g2TUdHMmtQRHM5YWhXSXhWcEtOSV9NRWpNdEVmVFBTSktqTlNHbXpFUXZrY0FsSkw1U19SMUlEeTlLUmJFS1V6Q0FQUW5aVzlYX3BhazJ2dDhUZ3hFVGE1UWxUZm5B?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-13",
+      "summary": "Introducing: The Studio Underd0g 04Series Calendar - Hodinkee",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wY3JTUjQ3ZGZfaFM1WWxFdzdaYmpsSmYwb2VUZ3RieEVpdlBMMk4tc3U2Qmh0WWFRVkZJT1k2Zk5KM0I0MXZyaEFtYUlobFNlY0NmbldFYkVRTXFFc0Rsek1fdVZZd2dSN0xsNUNPX1NLMU96UFE?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-13",
+      "summary": "Bloomway AI Introduces 3D Director Studio, Build Worlds and Direct AI Films with Natural Language - markets.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWlVVVHA5YWM4Q2g3YWtJR3VQTjdqamVPRWR5NHpEWEJKN1dqdEF3ZTNFSzQ0RzF5ald1X1RfcTBTa3dra3ZjNFZBNXlFc2JKX090R3VkbEJYaGtJcXdWdGhzWlFEM001TlRWTTJhcGRobVlrT3ZMR29GdEt5cC1CMlVLTS1ubk9XMzQzRkpMNDM2QjFBYlJZWFV2UWRsRG55bEdoZFE3SHhwNkhnWTE5UEVLR1F4Q1AtX3ZRYXFyN3Rod1hXM0tUOVlNcVMySUF1R3BHc21hQ09razg2VGNqNXdIYkRPRGF2TU1F?oc=5"
     },
     {
       "type": "launch",
@@ -112,7 +133,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-28",
       "summary": "Apple Releases Mac Studio With 512GB of RAM, But It Costs As Much As a Small Car - PCMag",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemhJb2ZhbkdyMTdLV1ZjY21hanNNQ1EtZTBVekpPVUhUcjNuY2N3MVQ4WUdXYTkwWVZMZm13MnlvZG01eGlqUXpqQnVuTWx2U3B1aFZ5aE83R2hWN3JfbEpWUGRkR2ZqcTBfZUk4ZjFOanAyejVpQlZwcjBvaVpHRWFBV2dzbVBGaDVYWUg5V3QyaXQ1RXc?oc=5"
@@ -182,21 +203,21 @@
     },
     {
       "type": "launch",
-      "contribution": 1.0,
+      "contribution": 0.9,
       "occurred_at": "2026-10-16",
       "summary": "Meta Releases Muse Spark Open With 816B Parameters for Local Mac Studio Execution: 21 outlets compared - NewsCord",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdEQ1NDFEOFR3b0R3RmhRckN4VW51aERsVUdCMFprYmJPTlBuajA1Zm1zdUF1ZTRqajRENEdVTEF4LWMyaU9Jd2VoeTVCN05Xb2dwVEZWUG5WWmRwWEhJZ3BLakJmdkY4Y0ZVWUpPTjhKME9lc1hXRkRab2lmUGdKQ0xtUy1NUlZaV2lBenV2RnVDaU5PNUR0OExpRUdlQVIxUFZUQ1VMVnJPb3JzbEtXdjVSODhFeTFJbmx1Tnh3Y042T3ZXem5UbTFWVk1IZG9pZ0hUT1VHU3VTZ1VJXzQxRUxralRFTHh0TXc?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.0,
+      "contribution": 0.9,
       "occurred_at": "2026-10-15",
       "summary": "Axtell High School launches first student broadcast and media production studio - KWTX",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXpRYTB3R3FHdU9EMWFXZ0ZSRTNLTl9PcVNBVDhGVDZvRmMyc0RkdXJzRWQtWEw1RTZmeWxYTXRCd2NjNWlYNmNjS294YVA4WFBHaHR6Q2JzNVNpUDNtYVczWlJEQ2hDMHN2NWtlUWpoenc0U0FQNUxoaXM3OE1xckE2Sm9Yb3dfMVdidnB0dHlUWVlaMFhUWFpxWlAxRUctV1pfMWZDS19kY09z0gHAAUFVX3lxTFA5R0c4WmpGX243LW5IbklaVktLcmp1LV9UZk1pVW5lYkFOOHJ5UGd1dEYyQnc4aUhKYloxM2M1TkozaG9kbDhPNnhjbHdHdGdCWWswWmNlUEVrQ0lqeWlycjdyaW9VVE5EZTFFLWtzUDVUam9Bc0pwVVRLa281bXM4VVFDWjlmNzloVFZnTzhlUEJJTDVnMnZ5Nm9ORWlxSlRnMFpwT09WcUY4a0VpbTg3OURGOFZkRGpYQzV4bDJTWA?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.0,
+      "contribution": 0.9,
       "occurred_at": "2026-10-15",
       "summary": "Meta launches new Muse Spark Open model, optimized to run on Mac Studio - 9to5Mac",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY0loOFJ3ZVpFVXlLOTVaZGZxV09Scy1PTzllRzJMdFZiMFRVMmFlSUFsNHdNMXRjaThKZlQ3eEFNS3BsZXhrSE9yRmhZeHd2VXc0ZWxBV2pXQ1lENm5EcVE0RW9pVU1rYnM5ZlVFS2V6eDJ3M0FKaVZwYTc0TDk5M2lBYTJIaGR0allGZnVMSTJEY0lYSzRiNWROT3Y1ZFV2NmJCbA?oc=5"
@@ -224,7 +245,7 @@
     },
     {
       "type": "expansion",
-      "contribution": 0.8,
+      "contribution": 0.7,
       "occurred_at": "2026-10-20",
       "summary": "News | Club Studio expands into Los Angeles office buildings - CoStar",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY1pTQjdaZERzdnZadUYyc29tV3NFU3d0LXB0ZnRxZWUxRmREV1MtS3l6dmNQSURMSjdjOUpKQzNWcjVOemExN2llWmwtRGtiZkFGbUUzYS11SnNrUk80cHZLcjJTa1oyeXpDX2lzUzJHMDdOS1hWS3dJNUtHeFRrbm1oc3hVRXlWc1p3Mll4TlZvNGtveDd6UDRPTQ?oc=5"

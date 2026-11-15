@@ -1,10 +1,31 @@
 {
   "domain": "vessel.dev",
   "name": "Vessel",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 30.9,
+  "score": 34.9,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-15",
+      "summary": "HD Hyundai Launches 600-Ton Unmanned Surface Vessel 'Alpha,' Targets U.S. Unmanned Warship Market - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsWE5oejZtMmo3c3F2TkZIYW1jTmlRQkdLZmM3UXJIVERZcTVuenYxWF9SSUdsZzJKSEo5MTFwRHpScFhBYnlOaFRoWHpCTDZfRmpET2ZVa09YYzBFN3dWTVZNOUs3TmNKb0pNMGplVjl3ZHkzNEE?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-15",
+      "summary": "HD Hyundai launches 600-ton autonomous vessel with US defense firm Anduril - The Korea Herald",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81N3AxYmZubVBLWnNqWmpYeVNhX2pyNG0xWXVzb05DOFQ5eHJsQ3VURGFTTTNwWFZXajJBcVFSdnVSdVotWDF6Z3luc2Z5azhZYmkxendlMA?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-15",
+      "summary": "HD Hyundai launches autonomous vessel developed with Anduril - Yonhap News Agency",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KYkprZ0ZveXk1TTVOQlEwZTVpaEx6U0E5eU5iUzZVY2FDOURzVkpncnoyaDJHNHhlNmZzRGVBTEwtcS03NUVqT1AxMGs4dmZxUlhZX1lvREZIQQ?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.5,
@@ -14,7 +35,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.5,
+      "contribution": 1.4,
       "occurred_at": "2026-11-13",
       "summary": "French vessel launches eastern Mediterranean surveys for cable project - Hürriyet Daily News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkdfbGRuSTdTSHlpU3VucnFIZ1pqbFBva1RncEdlTXA0a2NmWnQ4cU9OYXdfRWc4Z1dsOUZBcHZJbGNvTFlmNmxYNTRJRDFnYUJkNWt5XzVCU2pTUUFfNTNDUkY1YktVQ0RYOXFEaXlEZUdKRVpGTHhfMWNSWktiLW84aEpKTnpSNGhwa19zZzZrRDZWZThmZ0FEQUNGdkNYNkxld3l0RV9TUThaOVFWcg?oc=5"
@@ -98,7 +119,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.3,
+      "contribution": 1.2,
       "occurred_at": "2026-11-03",
       "summary": "CMA CGM launches electric inland vessel in Vietnam - electrive.com",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQjd3Z2QtNGxlWnlBZ2tTQ0RFX0dMSDZXSHJySmFveUtpa0tmb2kzME5KR3lKT05VUjFvM3IzRWVnRkpydlZqNnVjeGNjU1pnZ0J4Z3U1TTBMc0xOYkg3dVN3a2pQNUtZVDJfSG0yOFFhUXBiU283MUlfckllTlF5N3BodGZNR3FkLWtpM0NnVnZKUQ?oc=5"
@@ -112,21 +133,21 @@
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "Vard Launches New Energy Construction Vessel for Norwegian Owner - Marine News Magazine",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSkNXdGZDbTlwczJ5R2ItanV6SVNyTmFDSHpha2oyWlA5ZmE1RVJHSERTWllaNTBUa1RvZUFaY1V3WFZKMFRlWFhiNlpXNkFVdFNKdTN2MGhLTVFweDVyNTIzaXYzNlViUTJxcTBhWVFPbDZ3TkNkUEtPdXp2SjBQNGFR?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "'Industry’s first’ energy construction vessel launches one year after construction start - Offshore Energy",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWEhiYnp1bFVpaG00S1VtWnFCYVNtMVllQmlYUXVFR2lFdEpPUHE0NDNQaGNrNFFFYVVieVg0Vm9EbUxGOHhTanBKMnV3cDNPWllfMFZNTGdaUUZ6ZHdxbjZhX200QlVjN2R6cmhfQWUxeVBFRF9DVndGd2YwdTJzdkRBaVB3V1pFc0lITXFQX2M4VEhqN3BDXzROay16QTVfX2RJanBqSjFDMHVfa0JPZ083VDA0YmlxenVfSEJXVmFyblZRUm1J?oc=5"
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-28",
       "summary": "KISA Unveils First Dedicated Vessel for Maritime Cybersecurity Testing - THE ELEC, Korea Electronics Industry Media",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XWDNGOXItc3h6VWZQdnd5alBqMXZLWGhsdnEwMjF3SEFtVVlhSFpaeC1zMEVEcmZnWG53akJTLV9fWHdYS1RRc09WZ2JXUjRTTkZCSmhIaU56Y2pJZHA4TlAySm92WDA?oc=5"

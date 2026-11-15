@@ -1,13 +1,13 @@
 {
   "domain": "replit.com",
   "name": "Replit",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 5.5,
+  "score": 5.4,
   "contributions": [
     {
       "type": "leadership",
-      "contribution": 1.6,
+      "contribution": 1.5,
       "occurred_at": "2026-10-22",
       "summary": "Replit Appoints [person] President of Corporate Affairs, [person]",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQemdqVVM2VjQxMURvLVB0SVBqelNNRDUyX281WGZjUXpCY1U3U1hkUzQyNTdFNFRxeFM5T2V1bHE5TUdvX2pLWW9VMGoyNDVuT2JlelZEaVlXRGVRMXR5Q1lmZzhIcUs5bC1fQ2Y0bm9Sb0hBNkRZMWJOenlGcUhlbm9OSkFuNEFjQXRrSkkxSmJrVHVXN3ZXVkdNdGZwZUJBZDhWbWxaRlZpWTc5dFJqYjE2dUNFdXY5SVpJMk9IR2RtMW12dk5NcUtCSmFodDBlVDlIMw?oc=5"
@@ -59,8 +59,8 @@
       ]
     }
   ],
-  "open_postings": 31,
-  "long_open_roles": 10,
+  "open_postings": 30,
+  "long_open_roles": 9,
   "sources": {
     "ats": "ashby:replit",
     "edgar_cik": null,

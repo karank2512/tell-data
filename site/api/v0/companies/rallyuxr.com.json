@@ -1,7 +1,7 @@
 {
   "domain": "rallyuxr.com",
   "name": "Rally",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
   "score": 0.0,
   "contributions": [],
@@ -10,7 +10,7 @@
   "sources": {
     "ats": "ashby:rallyuxr",
     "edgar_cik": null,
-    "news": false
+    "news": true
   },
   "generated_by": "https://github.com/karank2512/tell-ai/commit/90959626585053a91620ad8068f5071c9ef58d2b",
   "why_not_higher": []

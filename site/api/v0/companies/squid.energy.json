@@ -1,9 +1,9 @@
 {
   "domain": "squid.energy",
   "name": "Squid",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 6.1,
+  "score": 6.0,
   "contributions": [
     {
       "type": "launch",
@@ -21,7 +21,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.4,
+      "contribution": 1.3,
       "occurred_at": "2026-11-09",
       "summary": "Squid releases live album CROWDS - Treble",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4dmgtRmlnc3EzZFF4XzAySVRKVFBpcnUxOE52Yno0Qm9oNURfOUdycGlWRWlnMXROcnZTb1Iyc0tBZ2xudnVWZllCcUxTTkFhaWl4SzJ5U2VGd0V6WGdmTmVnazNubWRnVDNrSA?oc=5"

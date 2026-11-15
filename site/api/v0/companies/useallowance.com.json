@@ -1,9 +1,9 @@
 {
   "domain": "useallowance.com",
   "name": "Allowance",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 5.6,
+  "score": 5.5,
   "contributions": [
     {
       "type": "launch",
@@ -42,7 +42,7 @@
     },
     {
       "type": "launch",
-      "contribution": 0.3,
+      "contribution": 0.2,
       "occurred_at": "2026-07-22",
       "summary": "Introducing One-Time Cards: A card number you control",
       "url": "https://useallowance.com/blog/introducing-one-time-cards/"

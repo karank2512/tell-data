@@ -1,14 +1,14 @@
 {
   "domain": "gusto.com",
   "name": "Gusto",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 14.6,
+  "score": 14.3,
   "contributions": [
     {
       "type": "hiring_velocity",
       "role_family": "sales",
-      "contribution": 2.8,
+      "contribution": 2.7,
       "occurred_at": "2026-11-11",
       "summary": "3 new sales roles in 7 days vs 0.5 baseline",
       "url": "https://boards.greenhouse.io/gusto",
@@ -53,7 +53,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.1,
+      "contribution": 1.0,
       "occurred_at": "2026-10-22",
       "summary": "Gusto Unveils New Tools to Help Small Businesses Start, Run, and Grow From Day One - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa2xyNk9mWEJjMm5GeUNYeTBNMDE5R3I4LWNuTjZKRnl2RnZReFVRVFJIVTc2TS0wYXhvOGlLUVN2aTJ3cHZJTTQ5MkU1SGFBM1F0c044M05paUxZNHlUbTNacWZOQlhMbmk1OXFtVmxnbEdWdzZHYVZWXzEyLWJnMVZ4aS1Kdw?oc=5"
@@ -88,10 +88,17 @@
     },
     {
       "type": "launch",
-      "contribution": 0.9,
+      "contribution": 0.8,
       "occurred_at": "2026-10-08",
       "summary": "New Name, More Gusto! Introducing CCAF’s Project Positive - POZ",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMekVXTjJjdDhXWFFjc1BKcEJORzU0djZrVDhoUlN5WS1RajdicnhielJuZTdUM1pGRGZRRk5CT3hSR09fbU5uQ2dTcFNKaEJpSTBzMUNWbWZvbWNjd1hFMTNJem5UbU9udjM2c2Y1MUIxdUZIVnhnLTd2d0xNUzA?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 0.8,
+      "occurred_at": "2026-10-07",
+      "summary": "Gusto Unveils Redesigned Gusto Pro, New Multi-Client Model Context Protocol, and Expanded Partner Program for Accountants - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWUttaHRpRWRHVHhPQmJVS09yU2pFY1drbTRoZ1lpeE9ncV9SNXZLNmNiZGIwM2F5anpEbjBQZmNjaWZ0a1NzTzljUGZxLVBIQjhFV05fNGdpZy1USjFwZWJoMWVyTEtOVVo2cG16M015ZklnSHMtalQ2QUprRTFwcVhZRU1LODQ4MGNhZUM1MnFkenB0bUlSQ1BYcTNfOWVyR2dNMWw1dUdneElNTHNjNVNUSmx0c3ZrY2VxVnpQcE9WdjNncW0ycVhSd1RadVNyVzFuVF9ya2V2LWdyZ0RJWVpUWU9FeTlWZlZqejhPN0JBc042WWNheWE0SzdpWTlwOU9YY0RB?oc=5"
     },
     {
       "type": "hiring_velocity",
@@ -119,13 +126,6 @@
       ]
     },
     {
-      "type": "launch",
-      "contribution": 0.8,
-      "occurred_at": "2026-10-07",
-      "summary": "Gusto Unveils Redesigned Gusto Pro, New Multi-Client Model Context Protocol, and Expanded Partner Program for Accountants - PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWUttaHRpRWRHVHhPQmJVS09yU2pFY1drbTRoZ1lpeE9ncV9SNXZLNmNiZGIwM2F5anpEbjBQZmNjaWZ0a1NzTzljUGZxLVBIQjhFV05fNGdpZy1USjFwZWJoMWVyTEtOVVo2cG16M015ZklnSHMtalQ2QUprRTFwcVhZRU1LODQ4MGNhZUM1MnFkenB0bUlSQ1BYcTNfOWVyR2dNMWw1dUdneElNTHNjNVNUSmx0c3ZrY2VxVnpQcE9WdjNncW0ycVhSd1RadVNyVzFuVF9ya2V2LWdyZ0RJWVpUWU9FeTlWZlZqejhPN0JBc042WWNheWE0SzdpWTlwOU9YY0RB?oc=5"
-    },
-    {
       "type": "hiring_velocity",
       "role_family": "engineering",
       "contribution": 0.5,
@@ -151,8 +151,8 @@
       ]
     }
   ],
-  "open_postings": 76,
-  "long_open_roles": 26,
+  "open_postings": 75,
+  "long_open_roles": 25,
   "sources": {
     "ats": "greenhouse:gusto",
     "edgar_cik": null,

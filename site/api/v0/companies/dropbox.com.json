@@ -1,14 +1,14 @@
 {
   "domain": "dropbox.com",
   "name": "Dropbox",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 21.4,
+  "score": 22.4,
   "contributions": [
     {
       "type": "hiring_velocity",
       "role_family": "customer",
-      "contribution": 2.0,
+      "contribution": 1.9,
       "occurred_at": "2026-11-14",
       "summary": "2 new customer roles in 7 days vs 0.5 baseline",
       "url": "https://boards.greenhouse.io/dropbox",
@@ -82,10 +82,17 @@
     },
     {
       "type": "launch",
-      "contribution": 1.4,
+      "contribution": 1.3,
       "occurred_at": "2026-11-09",
       "summary": "Dropbox Announces Plans to Acquire Tigris Data Inc. and Unveils DBX Agent Cloud as Part of AI-Powered Product Evolution - iTWire",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObWZVako4VFp2RzVUOWZweWdZanJyZm00aDhDNzVNOEZlY3E5T2NhRk9hZWJaNHZVbURudFVmanNoR2ItTERTbFlhemdzOVY1UzNkOU5aWDlRRnVxRGMxTE1SQi1fVFpCZVFMRmVrUVkwUldLNlhjQ0ljQkpUWE5KWmtrODdxNks3eUVGVlFjTkpyTDFiWHU3bXhVT1g5MXJOeTFVb3BNbHJjUHcySjRPV1hKbVhLTEhncHFyUnRnWTFYTzNsRldBVW5ueTJKRWZLbHFZWkVqVHB5QlRPMzNTTE5EbzFWOEZINWpnUHpxX2s?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.3,
+      "occurred_at": "2026-11-08",
+      "summary": "Dropbox Buys Tigris Data for About $350M and Launches DBX Agent Cloud, S3-Compatible Object Storage for AI ... - StorageReview.com",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEFmUXZSTHZsTUliWlpYTWJuVE9ibXczTUJ6T3hyTXV6eTNHOEU4eG4xMzY0Z08wUzRQalk4elpuQmU3dTBlZ0JrWldGVUlkcW0tcGRPNnZCc0VWNFVUR2FTSldua1JYUHFFa1hYWUFWNzVDcEREUTVvV2lrUV9IcFNxb3FxNUN5Z1FraHQxUnLSAZYBQVVfeXFMTUI4Vkt2NVFjY290enRIOVdNNlJhUUM5bmtBVEpfczVUYjRLcklaTHhNR1NQRTNHbkxpQU1JRzA3MWp0TUlGQnh2czdkcTU1NDA0cXJWa2U0TnNhLUNhMmc3Z00xYnZDTGx0YzZjSGJpNlRzTHM2YU5pRW9QbVdHcWl1WmxLUnFhdmd1ZzRKSFRtZUdvbWpB?oc=5"
     },
     {
       "type": "launch",
@@ -139,7 +146,7 @@
     {
       "type": "hiring_velocity",
       "role_family": "gtm_ops",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-22",
       "summary": "2 new gtm ops roles in 7 days vs 0.5 baseline",
       "url": "https://boards.greenhouse.io/dropbox",

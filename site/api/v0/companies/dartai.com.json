@@ -1,10 +1,38 @@
 {
   "domain": "dartai.com",
   "name": "Dart",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 7.5,
+  "score": 13.2,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-14",
+      "summary": "DART launches ‘Operation Access’ with barriers at downtown stations - WFAA",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONnNTWG9aZ3ppcXlzb2ZtVTBuam9HdlFmU3k1a1ZBSFNydVhBaVMtTXc2XzYyYkd1QWt0SzRtQWk4TGpVSldyaklNWmdDY3l5VHNzM2h0dmlHOUlmQmMybVVFei1EZkx4cDU0LWt4TWJfSk5nU0xxeGV5djF5QzZhQ2lfdmRYTzBESkdDeFZYdUJSUTlLdWdiblFqbWNvaUtzWG5hUEpXTm5QXzVkLUFPNl9wVGp6ZUN3RmprdmpGV0ZwQVRBRWhvbUNVM0JMMU1LaE8wakZGTmVuVDNHbWhuMFhORVdta21vSHJoWE5rcEt6U0xxT2c?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-13",
+      "summary": "DART releases annual report on North Texas transit - Transportation Today",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVRPZmZSVTkxeUZjXzl6NHlKYzBZakZJX3J4NEdGWVFYbGh4cHZSU0VxdGY5N2lZXzRxdHNheUl0NUlqTS1oT3hPU0FXeXNydEJ4dzNZNVVZcnFfNXAwbXE5enpCaU1hdkU0VGx0ZG1oSUNlSlJoUy1IZ3FaTl9MaGdwc0hjTi1YNkdEa3VnU3VfRGpweXNYMHl2VExpWDg?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-13",
+      "summary": "DART launches 90-day security initiative at key Dallas rail stations - CultureMap Dallas",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM1BJT0EzM0pXWWU0dFM5UE44NmFvcnBWTHExdy1YUDNfUTU1LUh0TEJyQnhVeXJ2Y2UtS0xxbnBxUGdHYWd3RFdmUjFHaUJhYUhQN19ZWlVFamNtMHRSR0ZQZThGZ2FhVGNQMnI0SVpxUzdzTDhyU2xZS3JuYzkyX1Y5bnpmNEdVOGhj?oc=5"
+    },
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-13",
+      "summary": "DART LAUNCHES OPERATION ACCESS TO ENHANCE SAFETY AND SECURITY - DART - Dallas",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ2xCYlhHSUh1Y3hvN3FINlNZSzVXcEl1R0c3OUdRS0x6TF9razhuQVFNQnJKdkpiSXliMmkwOWEzdVVKSkphLV9qOEZERHpSX1RscVJ2X3VzY0FhRE5oUTdnZDd0MGZqbkpSUDNXMnJ6R1FlVHVGcnhPckN0bVpDRnV1MFcya1dYeEZJSjBBNHpPMjNvWUdqaVlmYVFwMVlXZ2JsOEZLQmlsQndvTUNEbDZtWkhSbGl0SmU2ZTlHOGRpQmZlR3IzczdUandNVUhfalE?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.4,
@@ -14,7 +42,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.2,
+      "contribution": 1.1,
       "occurred_at": "2026-10-29",
       "summary": "DART unveils plan to upgrade Rehoboth Park and Ride - CoastTV",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMlNuaUh4dnFfakcyNHlxQWFmbWw3QjhUcHRjOEp5dXZEUXdCamZNNXVqLWcyLTh5VS04S3FOMDJLZF9WUlF5UWNzTE5LQUxMU3U5NV9IcUo3aFlvY1VsTF9yYVo4SWVGN09tMTVuMHZlUWZ5VXJPbC0zVnJnNWY3YUF3ZVgxTmxHdE9TZmNDb3lpWjlHQ21VNjFIcUdocThYdHpLcVZkZWlaTXpmWnZOQXdEYnAxbzV2TE1VcUZUQmNZSl9wcDV1eXNn?oc=5"
@@ -35,7 +63,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.1,
+      "contribution": 1.0,
       "occurred_at": "2026-10-22",
       "summary": "The Sanchez Government launches a dart at the PP after the designation of Álvarez de Toledo as number two on the Madrid list and has called it \"a very powerful message of radicalism\" - El Constitucional",
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOZlVYZVRJVTRMWlN2dGpWaUVlRTNQSWZtNEpwRldRMTQ5d1RpTE9HZ2s2aTAySTdzX2V5bWNPSFBmcnhZT0lZZ1lWY1JzY0JEX2lmN0hpNVh1eHdtRk1qN0FQU2czSUEzb1FiTF8zTWM0ZUNKTUdMUElhUnhjbjNsMGQtZFo2YVFsMnJnOVZhWEtKY1RYSmpvY2M4eGVWZXMxcDBhR0pqUlFxTEtfMEVNWk1odFpzVkVrM2pUSngxVVpfbDhvWFRyYXFjd3Vad1ZlOVQ5dTJhdUZPdW1aY2Z2ajZWdnpVMVM1WXNOVWpqekdZZHBxLWMwR19IUFU4dFNkWHpxWGNYVVNvVGdWVUVkSDJLcmZPUzZBMC1HeEl3cGpET1VOdlpvWW5CNHhTaDduY3l3THRIdFlXWlJNU2NMRGN2LURrXzJlck0xYkZJOHE?oc=5"

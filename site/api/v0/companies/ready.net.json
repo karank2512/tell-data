@@ -1,10 +1,17 @@
 {
   "domain": "ready.net",
   "name": "Ready",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 5.7,
+  "score": 7.1,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.5,
+      "occurred_at": "2026-11-14",
+      "summary": "Armed and ready to quack: Bundeswehr launches gun-toting rubber ducks - Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTFFtNy1rU1Bta2pFZXNteEExUUpwQ2drSE1QandNLUp4OXRkc1dnYjJWYU5nVE1PMnlPOTVobmc5MlZDMGptM0VsbktTd21oZ0Z0QTNkeTFEMWREVG5aY2hncEhHZlZvTERkMFNwUFZGRTQ5NkZWUVZZVG5VeVpYVDFqVXRlVUNlY2ZRN2V6enNxaUY2djlOTUJhZm1aX0lMR1Y2T3lUWmg4NG82dmZ2U3FXUFl2ZnAwYnc?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.4,
@@ -21,7 +28,7 @@
     },
     {
       "type": "launch",
-      "contribution": 1.1,
+      "contribution": 1.0,
       "occurred_at": "2026-10-23",
       "summary": "Rocket Report: SpaceX says no thanks to military launches; Spanish rocket nearly ready - Ars Technica",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWE1lVmZRVTlpUVdKREIxNnpXN1Z0N1ZNUG93cmdCOFl2Yk5Wcm9xalVNV1ptbTdfTDB0bTZKbjFPYm41VVozYlhyNmdwdGFBWnJWQ1dWZ1VYS3ZzdnZraXVzNGlOWTAxdFkwRXI1cE1NOE5HV0NHMDlPYzhEQWNTcHQ5T0gwMWRxQk9rdnE5N0x0b05ncU5UajZNcmJkejE0WVBPeUFzSDc5c2FIdTBIZGMwdTNabjNkYzJybTNNUVk?oc=5"
@@ -41,8 +48,8 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEM3X01pZlFNc3RjTC1DWm5QWU9aTnZGb2VyYnVuRXUwaTBkSHh0aE15UnFhaDBSTXZBN1ZWejFsOFdLdW5uaHdyQ21KaWFxN25QOFZSWUNLSHdDdmNwX1hmdXFWMFJ6cWxXalliZ2ZpLUFLbFlkZTFERU1YUDQtWHU2d1l6cW5fQnpiOEJ1ZXZGNDNfT3VjX2pjMzRQamhmWUlBZzEzNGFEaHV1TmtqdFdvU2hvT1U?oc=5"
     }
   ],
-  "open_postings": 3,
-  "long_open_roles": 2,
+  "open_postings": 2,
+  "long_open_roles": 1,
   "sources": {
     "ats": "ashby:ready",
     "edgar_cik": null,

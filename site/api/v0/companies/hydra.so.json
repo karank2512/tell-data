@@ -1,10 +1,17 @@
 {
   "domain": "hydra.so",
   "name": "Hydra",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 2.2,
+  "score": 3.6,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-13",
+      "summary": "Serial Cables Launches Hydra Command Center Turning the HYDRA's P - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWjRXMzhPbDZYaWR1UHZVc01tRk9PS0Vuc1RHZC0waTRzR1N3U0VkOTRUR3B0Smh3WThvNVh3bjlvTjZZelROMi1ybWx6ek90X2pPT2syQmROelFheG9mMFBoc1pndDFhWHV2UFR4YVJJMkZzUk94cFVaUWF5ejh1RzRGUmtSZFhqc21hU1MyUHlBLWk4QjVva3lWZFBjRDBGNjVTREgtTU9mWUk2YW96UVgtUmhSQQ?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.3,

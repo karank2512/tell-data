@@ -1,9 +1,9 @@
 {
   "domain": "alpaca.markets",
   "name": "Alpaca",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 34.4,
+  "score": 34.0,
   "contributions": [
     {
       "type": "funding",
@@ -14,14 +14,14 @@
     },
     {
       "type": "leadership",
-      "contribution": 1.7,
+      "contribution": 1.6,
       "occurred_at": "2026-10-29",
       "summary": "[person] Joins JPMorgan and [person] as US Settlement Hub Starts Tokenizing Stocks",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTERFcTVGT2htRXBFNmJqNGZ5YkJSbUpMZFZNZHY3R2pHT1phQXFDN3R1ZmdQWTVRZFl6LTZ2eUpCTXFudmJYMW85akJFNldsZDNJLVhiNEFKRndGUEJmQ0pmY1NpZVFSR1I4THhlb205U2pGY1I5eUxkWnFrS0VCM0ZqQXBoU21aNmh0eks3QUtsQU8tX0xIMHpnaTlVY3VXVjd4RW92SXo3UGliTEdkeEUycTRMZjdfR0tWNmlhTkhRNXpRY0VKdA?oc=5"
     },
     {
       "type": "leadership",
-      "contribution": 1.7,
+      "contribution": 1.6,
       "occurred_at": "2026-10-29",
       "summary": "[person] joins the launch of the DTCC Tokenization Service as one of the first broker partners",
       "url": "https://alpaca.markets/blog/alpaca-joins-launch-of-dtcc-tokenization-service/"
@@ -133,7 +133,7 @@
     },
     {
       "type": "launch",
-      "contribution": 0.7,
+      "contribution": 0.6,
       "occurred_at": "2026-09-23",
       "summary": "Upstox Launches US Equities Trading Through Partnership with Alpaca",
       "url": "https://alpaca.markets/blog/upstox-launches-us-equities-trading-through-partnership-with-alpaca/"
@@ -207,13 +207,13 @@
     },
     {
       "type": "launch",
-      "contribution": 0.3,
+      "contribution": 0.2,
       "occurred_at": "2026-07-21",
       "summary": "Alpaca Launches German Equities Trading via Deutsche Börse Xetra - Business Wire",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNVVzZVZZX3U1T3A1UTQ5Tm5IaThSUjVoa2Y5S016MGhRMnk1QWd2VlFmWFZBXzhEOUdHbHZ0dlBySEhNV3VVZ2dvcExFSk5lNDN0VkRkdTBGUTEyYzhNTzdJZ3ZtTHZxTnJ2alJiS1FHUWFWbmtZbXRQUXN0eWtZLUF6Q1dnMWJySHRBOG9YLWhONnZYaHpCelhQWWJETFdEdGhXVWZESFppTXp6RURhcmZRMVgyX0h0YlBvMA?oc=5"
     }
   ],
-  "open_postings": 68,
+  "open_postings": 67,
   "long_open_roles": 13,
   "sources": {
     "ats": "greenhouse:alpaca",

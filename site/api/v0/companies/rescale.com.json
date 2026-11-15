@@ -1,7 +1,7 @@
 {
   "domain": "rescale.com",
   "name": "Rescale",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
   "score": 3.7,
   "contributions": [
@@ -39,7 +39,7 @@
     }
   ],
   "open_postings": 18,
-  "long_open_roles": 9,
+  "long_open_roles": 10,
   "sources": {
     "ats": "ashby:rescale",
     "edgar_cik": null,

@@ -1,10 +1,17 @@
 {
   "domain": "joe-app.com",
   "name": "Joe",
-  "as_of": "2026-11-14",
+  "as_of": "2026-11-15",
   "profile": "default",
-  "score": 6.1,
+  "score": 7.5,
   "contributions": [
+    {
+      "type": "launch",
+      "contribution": 1.4,
+      "occurred_at": "2026-11-13",
+      "summary": "Joe Bonamassa releases new Christmas song - Blues Rock Review",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb25YRmdqXzFIaElGVENEZ2VBMllTNGpTSzM1YkNFT3FtdUpsUVJUaXFXTnJVTXMwZm5qdzlkVEx3TGh4SDlaV1poNjNMWVJSUE1UcnR3M2FWVUpmTUxwZ0xVZ3JWNDAyRkFaMmoyc3lSNXBKeXc5cXVQMllkY3BOQjF3NWM2TTZqdWc?oc=5"
+    },
     {
       "type": "launch",
       "contribution": 1.4,
