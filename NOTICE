@@ -1,0 +1,37 @@
+tell-data
+
+Copyright (c) 2026 Karan Kapur
+
+What the license covers
+-----------------------
+The Creative Commons Attribution 4.0 International license in the LICENSE
+file covers only the original work in this repository: the way events and
+snapshots are structured and compiled, the derived fields and scores that
+`tell publish` computes, and the generated site pages. Credit "tell-data by
+Karan Kapur, https://github.com/karank2512/tell-data" when you reuse it.
+
+What the license does not cover
+-------------------------------
+This repository is built from public third-party sources: job boards
+(Greenhouse, Lever, Ashby, SmartRecruiters), SEC EDGAR filings, news
+headlines and a public company directory. The underlying job postings,
+titles, company names, headlines, filing contents and URLs belong to their
+owners. Nothing here grants you any right to that material. Reuse of it is
+governed by each source's own terms. The code repository documents each
+source in docs/sources/ at https://github.com/karank2512/tell-ai.
+
+No personal data
+----------------
+No file is meant to hold a person's name, email address or phone number. If
+you find one, open an issue and it will be removed.
+
+Code
+----
+The code that produces this data is separate and is licensed Apache-2.0 in
+https://github.com/karank2512/tell-ai.
+
+No warranty
+-----------
+The data is generated automatically and provided as is. Signals and scores
+can be wrong or out of date. Check the linked source before you act on any
+of it.
